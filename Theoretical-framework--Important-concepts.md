@@ -38,10 +38,10 @@ To learn more about permutation test in general, please check out the following 
 To learn more about the specifics of our application of permutation test, check out the [Details]() section on our wiki
 
 **Advantage**
-	* By using permutation test, we are agnostic to the mode of interaction between the GWAS SNP and the OV SNP. 
-	* We don’t assume that the SNPs are acting independently and additively
-	* The p-value we obtain will be the best approximation of the real p-value given the current dataset
+ * By using permutation test, we are agnostic to the mode of interaction between the GWAS SNP and the OV SNP. 
+ * We don’t assume that the SNPs are acting independently and additively
+ * The p-value we obtain will be the best approximation of the real p-value given the current dataset
 
 **Disadvantage**
-	* Permutation tests are computationally heavy, and this burden increases with more complex models of risk and including more covariates. 
-	* Since our Bonferroni-corrected threshold can be very low, up to 10 million permutations might be needed. This is computationally heavy and might be too stringent.
+ * Permutation tests are computationally heavy, and this burden increases with more complex models of risk and including more covariates. 
+ * Since our Bonferroni-corrected threshold can be very low, up to 10 million permutations might be needed. This is computationally heavy and might be too stringent.
