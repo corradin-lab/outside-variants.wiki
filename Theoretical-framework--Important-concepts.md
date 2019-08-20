@@ -31,9 +31,9 @@ Note that in this example, risk is modeled using simple odds ratio as proxy. Ano
 How to we determine whether the increase in risk of an OV genotype is statistically significant or not? We use permutation test to generate the null distribution from our empirical distribution and compare the risk observed in our unpermuted data to this null distribution to obtain p-value for effect of outside variant genotype.
 
 To learn more about permutation test in general, please check out the following links:
-	* [Resampling (statistics) - Wikipedia](https://en.wikipedia.org/wiki/Resampling_(statistics)#Permutation_tests)
-	* http://faculty.washington.edu/kenrice/sisg/SISG-08-06.pdf
-	* https://thomasleeper.com/Rcourse/Tutorials/permutationtests.html
+ * [Resampling (statistics) - Wikipedia](https://en.wikipedia.org/wiki/Resampling_(statistics)#Permutation_tests)
+ * http://faculty.washington.edu/kenrice/sisg/SISG-08-06.pdf
+ * https://thomasleeper.com/Rcourse/Tutorials/permutationtests.html
 
 To learn more about the specifics of our application of permutation test, check out the [Details]() section on our wiki
 
